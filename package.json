@@ -1,0 +1,50 @@
+{
+  "name": "env-sync-guardian",
+  "version": "1.0.0",
+  "description": "CLI tool that treats .env as master and synchronizes all other env files",
+  "main": "dist/cli.js",
+  "type": "module",
+  "bin": {
+    "env-sync-guardian": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "dotenv",
+    "env-sync",
+    "cli",
+    "environment-variables",
+    "sync",
+    "guardian",
+    "automation",
+    "development-tools"
+  ],
+  "author": "KOeker",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KOeker/env-sync-guardian.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KOeker/env-sync-guardian/issues"
+  },
+  "homepage": "https://github.com/KOeker/env-sync-guardian#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "env-sync-guardian.config.example.json"
+  ]
+}

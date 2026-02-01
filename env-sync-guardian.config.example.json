@@ -1,0 +1,6 @@
+{
+  "masterEnv": ".env",
+  "autoDiscover": true,
+  "additionalEnvFiles": [],
+  "ignore": []
+}
