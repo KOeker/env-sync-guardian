@@ -3,7 +3,7 @@
 ![npm version](https://img.shields.io/npm/v/env-sync-guardian.svg)
 ![npm downloads](https://img.shields.io/npm/d18m/env-sync-guardian)
 ![node current](https://img.shields.io/node/v/env-sync-guardian)
-![node support](https://img.shields.io/badge/node-up_to_v22-brightgreen)
+![node support](https://img.shields.io/badge/node-%3E%3D16.20-brightgreen)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 A powerful CLI tool that treats `.env` as master and synchronizes all other environment files automatically.
@@ -266,7 +266,7 @@ Exclude specific files from synchronization.
 
 ## 📄 Requirements
 
-- Node.js >= 16.0.0
+- Node.js >= 16.20.0
 - npm >= 7.0.0
 
 ## 📝 License

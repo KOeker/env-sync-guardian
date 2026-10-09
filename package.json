@@ -1,6 +1,6 @@
 {
   "name": "env-sync-guardian",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "CLI tool that treats .env as master and synchronizes all other env files",
   "main": "dist/cli.js",
   "type": "module",
@@ -10,7 +10,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/cli.js",
-    "test": "echo \"Tests coming soon\" && exit 0"
+    "test": "npm run build && node --test"
   },
   "keywords": [
     "env",
@@ -35,11 +35,11 @@
   },
   "homepage": "https://github.com/KOeker/env-sync-guardian#readme",
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=16.20.0"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "typescript": "^5.0.0"
+    "@types/node": "^26.6.4",
+    "typescript": "^7.0.2"
   },
   "files": [
     "dist",
